@@ -9,7 +9,7 @@ const projects = [
       { platform: "Steam",       href: "https://store.steampowered.com/app/5031430/I_Buried_Steve/" },
     ] },
 
-  { year: 2027, name: "Kick Rocks", desc: "Slow, incremental game — kick rocks until they are perfect spheres.", icon: "assets/kick-rocks.jpg",
+  { year: 2027, name: "Kick Rocks", desc: "Kick a rock until it's round. That's the game. Then sell it, buy better shoes and kick a harder one.", icon: "assets/kick-rocks.jpg",
     group: "In development", status: "Coming soon",
     links: [
       { platform: "Steam",       href: "https://store.steampowered.com/app/5517930/Kick_Rocks/" },
