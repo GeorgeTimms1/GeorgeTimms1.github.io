@@ -9,6 +9,14 @@ const projects = [
       { platform: "Steam",       href: "https://store.steampowered.com/app/5031430/I_Buried_Steve/" },
     ] },
 
+  { year: 2027, name: "Kick Rocks", desc: "Slow, incremental game — kick rocks until they are perfect spheres.", icon: "assets/kick-rocks.jpg",
+    group: "In development", status: "Coming soon",
+    links: [
+      { platform: "Steam",       href: "https://store.steampowered.com/app/5517930/Kick_Rocks/" },
+      { platform: "iOS",         href: "#" }, // TODO: App Store link once listed
+      { platform: "Google Play", href: "#" }, // TODO: com.thyme.kickrocks once listed
+    ] },
+
   // 2026
   { year: 2026, name: "Vantage",      desc: "Net worth dashboard — cash, investments and property, kept private.", icon: "assets/vantage.jpg",
     group: "In development", status: "Coming soon",
